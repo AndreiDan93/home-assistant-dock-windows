@@ -87,3 +87,9 @@ To configure it manually, open `config.json` and modify the following fields:
    - Dock alignment
 
 > **Note:** The current position, lock state, and opacity level are automatically saved to `config.json` whenever you change them or close the application, so the Dock will open in the exact same configuration on the next run.
+
+## Support
+
+If you find this project helpful and want to support its development, consider buying me a coffee or becoming a patron!
+
+[![Support on Patreon](https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon)](https://www.patreon.com/cw/AndreiD993)
