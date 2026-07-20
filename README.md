@@ -4,6 +4,9 @@ This is a custom desktop dock built with Python and PyQt6, designed to control H
 
 The window is transparent, frameless, always stays on top of other windows, and supports Drag-and-Drop as well as opacity customization.
 
+<img width="2559" height="1378" alt="image" src="https://github.com/user-attachments/assets/a1864824-8140-43e2-8371-d1ca0afbedff" />
+
+
 ## How to Run
 
 You have two options to run the application: using the pre-built standalone executable or running it directly from the Python source code.
