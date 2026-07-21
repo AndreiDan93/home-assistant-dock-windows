@@ -6,6 +6,11 @@ The window is transparent, frameless, always stays on top of other windows, and 
 
 <img width="2559" height="1378" alt="image" src="https://github.com/user-attachments/assets/a1864824-8140-43e2-8371-d1ca0afbedff" />
 <img width="206" height="462" alt="image" src="https://github.com/user-attachments/assets/6a7283fa-106a-4cdd-9c2e-040be04aab99" />
+<img width="601" height="531" alt="image" src="https://github.com/user-attachments/assets/bce8e30e-ca1c-4f46-ada3-1e5cbbdfb588" />
+<img width="598" height="530" alt="image" src="https://github.com/user-attachments/assets/d5a3e7a9-15d5-40ce-abe2-45e7f8a1b5f0" />
+<img width="600" height="534" alt="image" src="https://github.com/user-attachments/assets/fcba20b7-1615-4536-ae4a-af47390f3443" />
+
+
 
 
 
